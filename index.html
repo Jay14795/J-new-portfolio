@@ -42,6 +42,11 @@
     <link rel="canonical" href="https://jay14795.github.io/J-new-portfolio/" />
     <meta name="theme-color" content="#070b14" />
 
+    <!-- Favicon (file: assets/favicon.svg) -->
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <!-- Optional: uncomment after uploading a 180x180 PNG for iPhone home screen -->
+    <!-- <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" /> -->
+
     <!-- Open Graph / Social -->
     <meta property="og:type" content="profile" />
     <meta property="og:site_name" content="Jay Gandhi Portfolio" />
@@ -77,11 +82,6 @@
     <meta
       name="twitter:image"
       content="https://jay14795.github.io/J-new-portfolio/assets/images/jay-gandhi.png"
-    />
-
-    <link
-      rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2306b6d4'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='%23070b14'%3EJG%3C/text%3E%3C/svg%3E"
     />
 
     <!-- Structured data: helps Google understand WHO Jay Gandhi is -->
@@ -402,15 +402,14 @@
         font-weight: 700;
         flex-shrink: 0;
       }
-      .logo-mark {
-        width: 38px;
-        height: 38px;
-        border-radius: 11px;
-        display: grid;
-        place-items: center;
-        background: var(--grad);
-        color: #070b14;
-        font-size: 0.95rem;
+      .logo-svg {
+        flex: none;
+        width: 40px;
+        height: 40px;
+        transition: transform 0.4s;
+      }
+      .logo:hover .logo-svg {
+        transform: rotate(-8deg) scale(1.06);
       }
       .logo small {
         display: block;
@@ -1360,10 +1359,6 @@
           grid-template-columns: repeat(3, 1fr);
           margin-top: 3.5rem;
         }
-        .stat:nth-child(4),
-        .stat:nth-child(5) {
-          grid-column: span 1;
-        }
         .about-grid {
           grid-template-columns: 1fr;
           gap: 2rem;
@@ -1470,6 +1465,10 @@
         .logo small {
           display: none;
         }
+        .logo-svg {
+          width: 36px;
+          height: 36px;
+        }
         .hero h1 {
           font-size: 2.4rem;
         }
@@ -1500,7 +1499,8 @@
       /* Touch devices: no hover lift that "sticks" after tapping */
       @media (hover: none) {
         .btn:hover,
-        .socials a:hover {
+        .socials a:hover,
+        .logo:hover .logo-svg {
           transform: none;
         }
       }
@@ -1537,12 +1537,61 @@
     <!-- ============ NAV ============ -->
     <header id="top">
       <nav class="container" aria-label="Main">
-        <a href="#home" class="logo"
-          ><span class="logo-mark">JG</span
-          ><span
-            >Jay Gandhi<small>QA Lead · Automation Architect</small></span
-          ></a
-        >
+        <a href="#home" class="logo" aria-label="Jay Gandhi – back to top">
+          <svg class="logo-svg" viewBox="0 0 64 64" aria-hidden="true">
+            <defs>
+              <linearGradient
+                id="navg"
+                gradientUnits="userSpaceOnUse"
+                x1="0"
+                y1="0"
+                x2="64"
+                y2="64"
+              >
+                <stop offset="0" stop-color="#22d3ee" />
+                <stop offset=".55" stop-color="#a78bfa" />
+                <stop offset="1" stop-color="#f472b6" />
+              </linearGradient>
+            </defs>
+            <rect
+              x="2"
+              y="2"
+              width="60"
+              height="60"
+              rx="15"
+              fill="#0c1222"
+              stroke="url(#navg)"
+              stroke-width="3"
+            />
+            <g
+              fill="none"
+              stroke="url(#navg)"
+              stroke-width="6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M24 19v16a7 7 0 0 1-14 0" />
+              <path d="M48.8 22.2A11 11 0 1 0 52 30h-8" />
+            </g>
+            <circle
+              cx="51"
+              cy="51"
+              r="7.5"
+              fill="#34d399"
+              stroke="#0c1222"
+              stroke-width="2.5"
+            />
+            <path
+              d="M47.6 51.2l2.3 2.3 4.2-4.6"
+              fill="none"
+              stroke="#0c1222"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span>Jay Gandhi<small>QA Lead · Automation Architect</small></span>
+        </a>
         <ul class="nav-links" id="navLinks">
           <li><a href="#about">About</a></li>
           <li><a href="#skills">Skills</a></li>
@@ -2192,23 +2241,23 @@
             Open to Senior QA / QA Lead roles, automation consulting and
             collaboration.
           </p>
-          <a href="mailto:REPLACE@example.com" class="btn btn-primary"
+          <a href="mailto:jaygandhi147@gmail.com" class="btn btn-primary"
             >✉ Say Hello</a
           >
           <div class="contact-grid">
-            <a class="card tilt" href="mailto:REPLACE@example.com"
+            <a class="card tilt" href="mailto:jaygandhi147@gmail.com"
               ><span class="kicker">Email</span>
               <h3>Email Me ↗</h3>
               <p>Send a professional enquiry directly.</p></a
             >
-            <a class="card tilt" href="tel:+91REPLACE"
+            <a class="card tilt" href="tel:+918733918538"
               ><span class="kicker">Phone</span>
               <h3>Call Me ↗</h3>
               <p>Discuss opportunities by phone.</p></a
             >
             <a
               class="card tilt"
-              href="https://www.linkedin.com/in/REPLACE-WITH-YOUR-LINKEDIN"
+              href="https://www.linkedin.com/in/jaygandhiqa/"
               target="_blank"
               rel="noopener"
               ><span class="kicker">LinkedIn</span>
