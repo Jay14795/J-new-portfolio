@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jay14795.github.io/J-new-portfolio/sitemap.xml
