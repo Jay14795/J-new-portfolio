@@ -1,0 +1,3256 @@
+<!doctype html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ═══════════════════════════════════════════
+     PRIMARY SEO META TAGS
+═══════════════════════════════════════════ -->
+    <title>Jay Gandhi | Senior QA Lead &amp; Test Automation Architect</title>
+    <meta
+      name="description"
+      content="Jay Gandhi is a quality assurance and test automation professional specializing in Cypress, Playwright, Selenium, AI-assisted testing and quality engineering."
+    />
+    <meta name="author" content="Jay Gandhi" />
+    <meta
+      name="robots"
+      content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+    />
+    <meta name="googlebot" content="index, follow" />
+    <meta name="language" content="English" />
+    <link rel="canonical" href="https://jay14795.github.io/J-new-portfolio/" />
+
+    <!-- ═══════════════════════════════════════════
+     OPEN GRAPH — Facebook, LinkedIn, WhatsApp
+═══════════════════════════════════════════ -->
+    <meta property="og:type" content="profile" />
+    <meta
+      property="og:title"
+      content="Jay Gandhi | Senior QA Lead & Test Automation Architect"
+    />
+    <meta
+      property="og:description"
+      content="Jay Gandhi is a quality assurance and test automation professional specializing in Cypress, Playwright, Selenium, AI-assisted testing and quality engineering."
+    />
+    <meta
+      property="og:url"
+      content="https://jay14795.github.io/J-new-portfolio/"
+    />
+    <meta property="og:site_name" content="Jay Gandhi Portfolio" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="profile:first_name" content="Jay" />
+    <meta property="profile:last_name" content="Gandhi" />
+
+    <!-- ═══════════════════════════════════════════
+     TWITTER / X CARD
+═══════════════════════════════════════════ -->
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="Jay Gandhi | Senior QA Lead & Test Automation Architect"
+    />
+    <meta
+      name="twitter:description"
+      content="Jay Gandhi is a quality assurance and test automation professional specializing in Cypress, Playwright, Selenium, AI-assisted testing and quality engineering."
+    />
+    <!-- ═══════════════════════════════════════════
+     GEO & LOCAL SEO
+═══════════════════════════════════════════ -->
+    <!-- ═══════════════════════════════════════════
+     JSON-LD STRUCTURED DATA (Rich Results)
+═══════════════════════════════════════════ -->
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <meta
+      name="google-site-verification"
+      content="36swNREiuMc6IWwAya2kU8hQYpmT4xzqiOii_KBLcI8"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <meta name="theme-color" content="#00d4ff" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Jay Gandhi QA Portfolio" />
+    <meta name="application-name" content="Jay Gandhi Portfolio" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      :root {
+        --bg: #07090f;
+        --bg2: #0c1018;
+        --bg3: #111622;
+        --card: #141b28;
+        --cyan: #00d4ff;
+        --cyan-dim: rgba(0, 212, 255, 0.15);
+        --green: #0dff8c;
+        --orange: #ff6b2b;
+        --white: #eef2f7;
+        --gray: #6b7c93;
+        --gray2: #4a5568;
+        --border: rgba(0, 212, 255, 0.1);
+        --border2: rgba(255, 255, 255, 0.06);
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Manrope", sans-serif;
+        background: var(--bg);
+        color: var(--white);
+        overflow-x: hidden;
+        cursor: none;
+      }
+
+      /* CURSOR */
+      #cur {
+        width: 10px;
+        height: 10px;
+        background: var(--cyan);
+        border-radius: 50%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        pointer-events: none;
+        z-index: 9999;
+        transition:
+          transform 0.12s,
+          background 0.2s;
+        mix-blend-mode: exclusion;
+      }
+      #cur-r {
+        width: 32px;
+        height: 32px;
+        border: 1px solid rgba(0, 212, 255, 0.4);
+        border-radius: 50%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        pointer-events: none;
+        z-index: 9998;
+        transition: all 0.06s linear;
+      }
+      body:hover #cur {
+        opacity: 1;
+      }
+
+      /* NAV */
+      nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        z-index: 500;
+        padding: 0 64px;
+        height: 70px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background: rgba(7, 9, 15, 0.9);
+        backdrop-filter: blur(24px);
+        border-bottom: 1px solid var(--border2);
+      }
+
+      /* SVG LOGO */
+      .nav-logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+      }
+      .nav-logo svg {
+        width: 44px;
+        height: 44px;
+      }
+      .nav-logo-text {
+        font-family: "Syne", sans-serif;
+        font-weight: 800;
+        font-size: 16px;
+        letter-spacing: 0.5px;
+        color: var(--white);
+      }
+      .nav-logo-sub {
+        font-size: 9px;
+        font-weight: 500;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--cyan);
+        display: block;
+        margin-top: -2px;
+      }
+
+      .nav-links {
+        list-style: none;
+        display: flex;
+        gap: 36px;
+      }
+      .nav-links a {
+        color: var(--gray);
+        text-decoration: none;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        transition: color 0.2s;
+        position: relative;
+        padding-bottom: 4px;
+      }
+      .nav-links a::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 1px;
+        background: var(--cyan);
+        transition: width 0.3s;
+      }
+      .nav-links a:hover {
+        color: var(--cyan);
+      }
+      .nav-links a:hover::after {
+        width: 100%;
+      }
+      .nav-cta {
+        background: var(--cyan);
+        color: var(--bg);
+        padding: 9px 24px;
+        border-radius: 3px;
+        font-family: "Syne", sans-serif;
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        text-decoration: none;
+        transition: all 0.25s;
+        border: 1px solid var(--cyan);
+      }
+      .nav-cta:hover {
+        background: transparent;
+        color: var(--cyan);
+      }
+
+      /* HERO */
+      .hero {
+        min-height: 100vh;
+        display: grid;
+        grid-template-columns: 1fr 460px;
+        align-items: center;
+        padding: 100px 64px 60px 80px;
+        gap: 60px;
+        position: relative;
+        overflow: hidden;
+      }
+      .hero-bg {
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(
+            ellipse 70% 70% at -5% 60%,
+            rgba(0, 212, 255, 0.05) 0%,
+            transparent 55%
+          ),
+          radial-gradient(
+            ellipse 50% 50% at 105% 20%,
+            rgba(13, 255, 140, 0.04) 0%,
+            transparent 55%
+          );
+      }
+      .grid-overlay {
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(rgba(0, 212, 255, 0.025) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(0, 212, 255, 0.025) 1px, transparent 1px);
+        background-size: 64px 64px;
+      }
+      .noise {
+        position: absolute;
+        inset: 0;
+        opacity: 0.03;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      }
+      .hero-left {
+        position: relative;
+        z-index: 2;
+      }
+      .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        background: rgba(13, 255, 140, 0.07);
+        border: 1px solid rgba(13, 255, 140, 0.2);
+        padding: 6px 16px;
+        border-radius: 2px;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 2.5px;
+        text-transform: uppercase;
+        color: var(--green);
+        margin-bottom: 30px;
+      }
+      .badge-dot {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: var(--green);
+        animation: blink 2s infinite;
+      }
+      @keyframes blink {
+        0%,
+        100% {
+          box-shadow: 0 0 0 0 rgba(13, 255, 140, 0.5);
+        }
+        50% {
+          box-shadow: 0 0 0 7px rgba(13, 255, 140, 0);
+        }
+      }
+      .hero-hey {
+        font-family: "DM Mono", monospace;
+        font-size: 13px;
+        color: var(--cyan);
+        letter-spacing: 2px;
+        margin-bottom: 14px;
+      }
+      .hero-hey span {
+        color: var(--gray);
+      }
+      h1 {
+        font-family: "Syne", sans-serif;
+        font-weight: 800;
+        font-size: clamp(58px, 5.5vw, 88px);
+        line-height: 0.95;
+        letter-spacing: -2.5px;
+        margin-bottom: 22px;
+      }
+      h1 .line1 {
+        display: block;
+        color: var(--white);
+      }
+      h1 .line2 {
+        display: block;
+        background: linear-gradient(95deg, var(--cyan) 0%, var(--green) 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .hero-sub {
+        font-size: 14px;
+        color: var(--gray);
+        letter-spacing: 0.5px;
+        margin-bottom: 24px;
+        padding-left: 14px;
+        border-left: 2px solid var(--cyan);
+        line-height: 1.6;
+      }
+      .hero-p {
+        font-size: 15px;
+        line-height: 1.9;
+        color: rgba(238, 242, 247, 0.62);
+        max-width: 520px;
+        margin-bottom: 40px;
+      }
+      .hero-p strong {
+        color: var(--cyan);
+        font-weight: 600;
+      }
+      .hero-btns {
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+      .btn-main {
+        background: linear-gradient(90deg, var(--cyan), var(--green));
+        color: var(--bg);
+        padding: 14px 34px;
+        font-family: "Syne", sans-serif;
+        font-weight: 800;
+        font-size: 13px;
+        letter-spacing: 1px;
+        text-decoration: none;
+        border-radius: 3px;
+        transition: all 0.3s;
+        box-shadow: 0 0 24px rgba(0, 212, 255, 0.25);
+      }
+      .btn-main:hover {
+        box-shadow: 0 0 44px rgba(0, 212, 255, 0.5);
+        transform: translateY(-2px);
+      }
+      .btn-sec {
+        background: transparent;
+        color: var(--white);
+        padding: 14px 34px;
+        font-family: "Syne", sans-serif;
+        font-weight: 700;
+        font-size: 13px;
+        letter-spacing: 1px;
+        text-decoration: none;
+        border-radius: 3px;
+        border: 1px solid var(--border2);
+        transition: all 0.3s;
+      }
+      .btn-sec:hover {
+        border-color: rgba(0, 212, 255, 0.4);
+        color: var(--cyan);
+      }
+
+      /* HERO PHOTO */
+      .hero-right {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        justify-content: center;
+      }
+      .photo-wrap {
+        position: relative;
+        width: 380px;
+      }
+      .photo-halo {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 360px;
+        height: 360px;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(0, 212, 255, 0.12) 0%,
+          transparent 70%
+        );
+        filter: blur(28px);
+        pointer-events: none;
+      }
+      .photo-frame {
+        position: relative;
+        border-radius: 6px;
+        overflow: hidden;
+        border: 1px solid rgba(0, 212, 255, 0.18);
+      }
+      .photo-frame::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 2px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          var(--cyan),
+          var(--green),
+          transparent
+        );
+        z-index: 3;
+      }
+      .photo-frame::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 45%;
+        background: linear-gradient(
+          to top,
+          rgba(7, 9, 15, 0.85) 0%,
+          transparent 100%
+        );
+        z-index: 2;
+      }
+      .photo-frame img {
+        width: 100%;
+        display: block;
+        filter: saturate(0.88) contrast(1.08);
+      }
+
+      /* removed photo overlay tag — company name removed */
+      .photo-yr {
+        position: absolute;
+        top: -18px;
+        right: -18px;
+        width: 76px;
+        height: 76px;
+        background: linear-gradient(135deg, var(--cyan), var(--green));
+        border-radius: 50%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-family: "Syne", sans-serif;
+        box-shadow: 0 0 28px rgba(0, 212, 255, 0.35);
+        z-index: 4;
+      }
+      .photo-yr .n {
+        font-size: 26px;
+        font-weight: 800;
+        color: var(--bg);
+        line-height: 1;
+      }
+      .photo-yr .l {
+        font-size: 8px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        color: var(--bg);
+      }
+
+      /* STATS */
+      .stats-bar {
+        background: var(--bg2);
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+      }
+      .st {
+        padding: 30px 40px;
+        text-align: center;
+        border-right: 1px solid var(--border2);
+        position: relative;
+        overflow: hidden;
+        transition: background 0.3s;
+      }
+      .st:hover {
+        background: rgba(0, 212, 255, 0.04);
+      }
+      .st:last-child {
+        border-right: none;
+      }
+      .st-n {
+        font-family: "Syne", sans-serif;
+        font-weight: 800;
+        font-size: 46px;
+        line-height: 1;
+        background: linear-gradient(130deg, var(--cyan), var(--green));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .st-l {
+        font-size: 10px;
+        color: var(--gray);
+        margin-top: 7px;
+        letter-spacing: 2.5px;
+        text-transform: uppercase;
+      }
+
+      /* SECTIONS */
+      section {
+        padding: 96px 80px;
+      }
+      .s-eye {
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 4px;
+        text-transform: uppercase;
+        color: var(--cyan);
+        margin-bottom: 14px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .s-eye::before {
+        content: "";
+        width: 28px;
+        height: 1px;
+        background: var(--cyan);
+      }
+      h2.s-ttl {
+        font-family: "Syne", sans-serif;
+        font-weight: 800;
+        font-size: clamp(34px, 3.8vw, 54px);
+        line-height: 1.05;
+        letter-spacing: -1px;
+        margin-bottom: 52px;
+      }
+      h2.s-ttl em {
+        font-style: normal;
+        background: linear-gradient(90deg, var(--cyan), var(--green));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      /* SKILLS */
+      #skills {
+        scroll-margin-top: 80px;
+        background: var(--bg);
+      }
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+        gap: 2px;
+      }
+      .sk {
+        background: var(--card);
+        padding: 28px 30px;
+        position: relative;
+        overflow: hidden;
+        transition: all 0.3s;
+        border: 1px solid transparent;
+      }
+      .sk::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 0;
+        height: 3px;
+        background: linear-gradient(90deg, var(--cyan), var(--green));
+        transition: width 0.5s;
+      }
+      .sk:hover {
+        border-color: var(--border);
+        background: var(--bg3);
+      }
+      .sk:hover::before {
+        width: 100%;
+      }
+      .sk-cat {
+        font-family: "DM Mono", monospace;
+        font-size: 9px;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--cyan);
+        margin-bottom: 8px;
+      }
+      .sk-name {
+        font-family: "Syne", sans-serif;
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--white);
+        margin-bottom: 8px;
+      }
+      .sk-desc {
+        font-size: 12.5px;
+        color: var(--gray);
+        line-height: 1.75;
+      }
+      .sk-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: 14px;
+      }
+      .chip {
+        font-size: 10px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        background: rgba(0, 212, 255, 0.07);
+        border: 1px solid rgba(0, 212, 255, 0.15);
+        color: var(--cyan);
+        padding: 3px 10px;
+        border-radius: 2px;
+      }
+
+      /* EXPERIENCE */
+      #experience {
+        background: var(--bg2);
+        scroll-margin-top: 80px;
+      }
+      .exp-wrap {
+        display: grid;
+        grid-template-columns: 260px 1fr;
+        gap: 56px;
+      }
+      .exp-tabs {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+        position: sticky;
+        top: 90px;
+        height: fit-content;
+      }
+      .exp-tab {
+        padding: 14px 18px;
+        border-radius: 3px;
+        cursor: pointer;
+        border-left: 2px solid transparent;
+        transition: all 0.2s;
+      }
+      .exp-tab.active,
+      .exp-tab:hover {
+        background: rgba(0, 212, 255, 0.07);
+        border-left-color: var(--cyan);
+      }
+      .et-role {
+        font-family: "Syne", sans-serif;
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--white);
+      }
+      .et-co {
+        font-size: 11px;
+        color: var(--gray);
+        margin-top: 2px;
+      }
+      .et-yr {
+        font-size: 10px;
+        color: var(--cyan);
+        margin-top: 2px;
+        font-family: "DM Mono", monospace;
+        letter-spacing: 1px;
+      }
+      .exp-panel {
+        display: none;
+        animation: fadeIn 0.3s ease;
+      }
+      .exp-panel.active {
+        display: block;
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateX(12px);
+        }
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+      .ep-role {
+        font-family: "Syne", sans-serif;
+        font-size: 26px;
+        font-weight: 800;
+        color: var(--white);
+        margin-bottom: 6px;
+      }
+      .ep-co {
+        font-size: 14px;
+        font-weight: 600;
+        background: linear-gradient(90deg, var(--cyan), var(--green));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .ep-meta {
+        font-family: "DM Mono", monospace;
+        font-size: 11px;
+        color: var(--gray);
+        margin-top: 4px;
+        margin-bottom: 24px;
+      }
+      .ep-bullets {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 13px;
+      }
+      .ep-bullets li {
+        font-size: 14px;
+        color: rgba(238, 242, 247, 0.68);
+        line-height: 1.8;
+        padding-left: 22px;
+        position: relative;
+      }
+      .ep-bullets li::before {
+        content: "▸";
+        position: absolute;
+        left: 0;
+        top: 2px;
+        color: var(--cyan);
+        font-size: 10px;
+      }
+
+      /* PROJECTS — modal-based */
+      #projects {
+        scroll-margin-top: 80px;
+        background: var(--bg);
+      }
+      .proj-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+        gap: 18px;
+      }
+      .proj-card {
+        background: var(--card);
+        border: 1px solid var(--border2);
+        border-radius: 6px;
+        overflow: hidden;
+        cursor: pointer;
+        transition: all 0.3s;
+        position: relative;
+      }
+      .proj-card::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 6px;
+        box-shadow: inset 0 0 0 1px rgba(0, 212, 255, 0);
+        transition: box-shadow 0.3s;
+        pointer-events: none;
+      }
+      .proj-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 18px 50px rgba(0, 0, 0, 0.5);
+      }
+      .proj-card:hover::after {
+        box-shadow: inset 0 0 0 1px rgba(0, 212, 255, 0.4);
+      }
+      .proj-head {
+        padding: 22px 26px;
+        background: linear-gradient(
+          135deg,
+          var(--bg3),
+          rgba(0, 212, 255, 0.03)
+        );
+        border-bottom: 1px solid var(--border2);
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+      }
+      .proj-name {
+        font-family: "Syne", sans-serif;
+        font-size: 19px;
+        font-weight: 800;
+        color: var(--white);
+      }
+      .proj-badge {
+        font-size: 9px;
+        font-weight: 800;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        background: var(--cyan);
+        color: var(--bg);
+        padding: 4px 10px;
+        border-radius: 2px;
+        white-space: nowrap;
+      }
+      .proj-body {
+        padding: 20px 26px;
+      }
+      .proj-period {
+        font-family: "DM Mono", monospace;
+        font-size: 10px;
+        color: var(--gray);
+        margin-bottom: 10px;
+        letter-spacing: 1px;
+      }
+      .proj-short {
+        font-size: 13px;
+        color: var(--gray);
+        line-height: 1.7;
+      }
+      .proj-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: 14px;
+      }
+      .ptag {
+        font-size: 10px;
+        font-weight: 600;
+        background: rgba(124, 58, 237, 0.12);
+        border: 1px solid rgba(124, 58, 237, 0.22);
+        color: #a78bfa;
+        padding: 3px 9px;
+        border-radius: 2px;
+      }
+      .proj-footer {
+        padding: 14px 26px;
+        border-top: 1px solid var(--border2);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .proj-click {
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        color: var(--cyan);
+      }
+      .proj-arrow {
+        font-size: 16px;
+        color: var(--cyan);
+        transition: transform 0.2s;
+      }
+      .proj-card:hover .proj-arrow {
+        transform: translateX(4px);
+      }
+
+      /* PROJECT MODAL */
+      .modal-overlay {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(7, 9, 15, 0.88);
+        backdrop-filter: blur(16px);
+        z-index: 800;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+      }
+      .modal-overlay.open {
+        display: flex;
+      }
+      .modal {
+        background: var(--bg3);
+        border: 1px solid rgba(0, 212, 255, 0.18);
+        border-radius: 10px;
+        width: 100%;
+        max-width: 780px;
+        max-height: 90vh;
+        overflow-y: auto;
+        position: relative;
+        animation: modalIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+      }
+      @keyframes modalIn {
+        from {
+          opacity: 0;
+          transform: scale(0.9) translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: scale(1) translateY(0);
+        }
+      }
+      .modal-top {
+        background: linear-gradient(
+          135deg,
+          var(--bg2),
+          rgba(0, 212, 255, 0.05)
+        );
+        padding: 36px 40px 28px;
+        border-bottom: 1px solid var(--border2);
+        position: relative;
+      }
+      .modal-close {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        width: 36px;
+        height: 36px;
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid var(--border2);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        font-size: 16px;
+        color: var(--gray);
+        transition: all 0.2s;
+      }
+      .modal-close:hover {
+        background: rgba(0, 212, 255, 0.1);
+        color: var(--cyan);
+        border-color: var(--cyan);
+      }
+      .modal-role-badge {
+        display: inline-block;
+        font-size: 9px;
+        font-weight: 800;
+        letter-spacing: 2.5px;
+        text-transform: uppercase;
+        background: var(--cyan);
+        color: var(--bg);
+        padding: 4px 12px;
+        border-radius: 2px;
+        margin-bottom: 14px;
+      }
+      .modal-title {
+        font-family: "Syne", sans-serif;
+        font-size: 32px;
+        font-weight: 800;
+        color: var(--white);
+        margin-bottom: 8px;
+      }
+      .modal-period {
+        font-family: "DM Mono", monospace;
+        font-size: 11px;
+        color: var(--gray);
+        letter-spacing: 1px;
+      }
+      .modal-body {
+        padding: 32px 40px;
+      }
+      .modal-section-label {
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--cyan);
+        margin-bottom: 14px;
+        margin-top: 24px;
+      }
+      .modal-section-label:first-child {
+        margin-top: 0;
+      }
+      .modal-desc {
+        font-size: 14px;
+        color: rgba(238, 242, 247, 0.7);
+        line-height: 1.85;
+        margin-bottom: 12px;
+      }
+      .modal-bullets {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 11px;
+        margin-bottom: 16px;
+      }
+      .modal-bullets li {
+        font-size: 13.5px;
+        color: rgba(238, 242, 247, 0.65);
+        line-height: 1.75;
+        padding-left: 20px;
+        position: relative;
+      }
+      .modal-bullets li::before {
+        content: "▸";
+        position: absolute;
+        left: 0;
+        top: 2px;
+        color: var(--cyan);
+        font-size: 9px;
+      }
+      .modal-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .modal-tag {
+        font-size: 11px;
+        font-weight: 600;
+        background: rgba(0, 212, 255, 0.08);
+        border: 1px solid rgba(0, 212, 255, 0.18);
+        color: var(--cyan);
+        padding: 5px 12px;
+        border-radius: 2px;
+      }
+
+      /* CERTS */
+      #certifications {
+        scroll-margin-top: 80px;
+        background: var(--bg2);
+      }
+      .cert-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 14px;
+      }
+      .cert-card {
+        background: var(--card);
+        border: 1px solid var(--border2);
+        border-radius: 5px;
+        padding: 22px;
+        display: flex;
+        gap: 14px;
+        align-items: flex-start;
+        transition: all 0.25s;
+        position: relative;
+        overflow: hidden;
+      }
+      .cert-card::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background: linear-gradient(90deg, var(--cyan), var(--green));
+        transition: width 0.4s;
+      }
+      .cert-card:hover {
+        border-color: rgba(0, 212, 255, 0.25);
+      }
+      .cert-card:hover::after {
+        width: 100%;
+      }
+      .cert-ico {
+        font-size: 26px;
+        flex-shrink: 0;
+      }
+      .cert-title {
+        font-size: 13.5px;
+        font-weight: 600;
+        color: var(--white);
+        line-height: 1.5;
+      }
+      .cert-sub {
+        font-size: 11px;
+        color: var(--gray);
+        margin-top: 3px;
+      }
+
+      /* CONTACT */
+      #contact {
+        scroll-margin-top: 80px;
+        background: var(--bg);
+        position: relative;
+        overflow: hidden;
+      }
+      #contact::before {
+        content: "";
+        position: absolute;
+        top: -150px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 700px;
+        height: 350px;
+        border-radius: 50%;
+        background: radial-gradient(
+          ellipse,
+          rgba(0, 212, 255, 0.05) 0%,
+          transparent 70%
+        );
+        pointer-events: none;
+      }
+      .contact-wrap {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 72px;
+        align-items: start;
+      }
+      .contact-cards {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+      .c-card {
+        background: var(--card);
+        border: 1px solid var(--border2);
+        border-radius: 5px;
+        padding: 18px 22px;
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        text-decoration: none;
+        transition: all 0.25s;
+      }
+      .c-card:hover {
+        border-color: rgba(0, 212, 255, 0.3);
+        transform: translateX(5px);
+      }
+      .c-ico {
+        width: 46px;
+        height: 46px;
+        flex-shrink: 0;
+        background: rgba(0, 212, 255, 0.07);
+        border: 1px solid rgba(0, 212, 255, 0.18);
+        border-radius: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+      }
+      .c-lbl {
+        font-size: 10px;
+        color: var(--gray);
+        letter-spacing: 2px;
+        text-transform: uppercase;
+      }
+      .c-val {
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--white);
+        margin-top: 3px;
+      }
+      .c-val a {
+        color: var(--cyan);
+        text-decoration: none;
+      }
+
+      /* CONTACT FORM */
+      .cf {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+      }
+      .cf-intro {
+        font-size: 14px;
+        line-height: 1.9;
+        color: rgba(238, 242, 247, 0.6);
+        margin-bottom: 28px;
+      }
+      .cf-intro strong {
+        color: var(--cyan);
+      }
+      .cf-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+      }
+      .fg {
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+        margin-bottom: 14px;
+      }
+      .fg.full {
+        grid-column: 1/-1;
+      }
+      .fg label {
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 2.5px;
+        text-transform: uppercase;
+        color: var(--gray);
+      }
+      .fg input,
+      .fg textarea,
+      .fg select {
+        background: var(--bg2);
+        border: 1px solid var(--border2);
+        border-radius: 3px;
+        color: var(--white);
+        padding: 13px 16px;
+        font-family: "Manrope", sans-serif;
+        font-size: 13.5px;
+        outline: none;
+        transition: border-color 0.2s;
+        resize: none;
+        width: 100%;
+      }
+      .fg input:focus,
+      .fg textarea:focus,
+      .fg select:focus {
+        border-color: rgba(0, 212, 255, 0.4);
+      }
+      .fg input::placeholder,
+      .fg textarea::placeholder {
+        color: var(--gray2);
+      }
+      .fg select option {
+        background: var(--bg2);
+        color: var(--white);
+      }
+      .cf-submit {
+        width: 100%;
+        background: linear-gradient(90deg, var(--cyan), var(--green));
+        color: var(--bg);
+        border: none;
+        padding: 15px;
+        font-family: "Syne", sans-serif;
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        border-radius: 3px;
+        cursor: pointer;
+        transition: all 0.3s;
+        box-shadow: 0 0 22px rgba(0, 212, 255, 0.2);
+        margin-top: 4px;
+      }
+      .cf-submit:hover {
+        box-shadow: 0 0 44px rgba(0, 212, 255, 0.4);
+        transform: translateY(-2px);
+      }
+      .cf-note {
+        font-size: 11px;
+        color: var(--gray);
+        margin-top: 10px;
+        text-align: center;
+      }
+      .cf-success {
+        display: none;
+        text-align: center;
+        padding: 32px;
+        background: rgba(13, 255, 140, 0.07);
+        border: 1px solid rgba(13, 255, 140, 0.2);
+        border-radius: 5px;
+      }
+      .cf-success-icon {
+        font-size: 40px;
+        margin-bottom: 12px;
+      }
+      .cf-success-title {
+        font-family: "Syne", sans-serif;
+        font-size: 20px;
+        font-weight: 800;
+        color: var(--green);
+        margin-bottom: 8px;
+      }
+      .cf-success-sub {
+        font-size: 13px;
+        color: var(--gray);
+      }
+
+      /* FOOTER */
+      footer {
+        background: var(--bg2);
+        border-top: 1px solid var(--border2);
+        padding: 32px 80px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .ft-logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .ft-logo svg {
+        width: 36px;
+        height: 36px;
+      }
+      .ft-name {
+        font-family: "Syne", sans-serif;
+        font-weight: 800;
+        font-size: 14px;
+        color: var(--white);
+      }
+      .ft-copy {
+        font-size: 11px;
+        color: var(--gray);
+      }
+      .ft-links {
+        display: flex;
+        gap: 24px;
+      }
+      .ft-links a {
+        font-size: 11px;
+        color: var(--gray);
+        text-decoration: none;
+        letter-spacing: 1px;
+        transition: color 0.2s;
+      }
+      .ft-links a:hover {
+        color: var(--cyan);
+      }
+
+      /* REVEAL */
+      .rv {
+        opacity: 1;
+        transform: none;
+        transition:
+          opacity 0.65s ease,
+          transform 0.65s ease;
+      }
+      .rv.in {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      .d1 {
+        transition-delay: 0.1s;
+      }
+      .d2 {
+        transition-delay: 0.2s;
+      }
+      .d3 {
+        transition-delay: 0.3s;
+      }
+      .d4 {
+        transition-delay: 0.4s;
+      }
+
+      /* ── HAMBURGER MENU ── */
+      .hamburger {
+        display: none;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+        padding: 8px;
+        background: none;
+        border: none;
+        z-index: 600;
+      }
+      .hamburger span {
+        display: block;
+        width: 24px;
+        height: 2px;
+        background: var(--white);
+        border-radius: 2px;
+        transition: all 0.3s;
+      }
+      .hamburger.open span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+      }
+      .hamburger.open span:nth-child(2) {
+        opacity: 0;
+      }
+      .hamburger.open span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+      }
+      .mobile-menu {
+        display: none;
+        position: fixed;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background: rgba(7, 9, 15, 0.98);
+        backdrop-filter: blur(20px);
+        border-bottom: 1px solid var(--border);
+        z-index: 499;
+        padding: 24px 24px 32px;
+        flex-direction: column;
+        gap: 0;
+        overflow-y: auto;
+        max-height: calc(100vh - 70px);
+      }
+      .mobile-menu.open {
+        display: flex;
+      }
+      .mobile-menu a {
+        color: var(--white);
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        padding: 14px 0;
+        border-bottom: 1px solid var(--border2);
+        display: block;
+        transition: color 0.2s;
+      }
+      .mobile-menu a:hover {
+        color: var(--cyan);
+      }
+      .mobile-menu .m-cta {
+        margin-top: 20px;
+        background: var(--cyan);
+        color: var(--bg);
+        padding: 14px 24px;
+        border-radius: 3px;
+        text-align: center;
+        font-family: "Syne", sans-serif;
+        font-weight: 800;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        border: none;
+      }
+
+      /* ── TABLET (max 1024px) ── */
+      @media (max-width: 1024px) {
+        nav {
+          padding: 0 32px;
+        }
+        .nav-links {
+          gap: 22px;
+        }
+        .hero {
+          padding: 100px 40px 60px 48px;
+          gap: 40px;
+        }
+        .photo-wrap {
+          width: 320px;
+        }
+        section {
+          padding: 80px 48px;
+        }
+        .skills-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .proj-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .cert-grid {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        .stats-bar {
+          grid-template-columns: repeat(4, 1fr);
+        }
+        footer {
+          padding: 28px 48px;
+        }
+      }
+
+      /* ── MOBILE LANDSCAPE + SMALL TABLET (max 768px) ── */
+      @media (max-width: 768px) {
+        nav {
+          padding: 0 20px;
+        }
+        .nav-links,
+        .nav-cta {
+          display: none;
+        }
+        .hamburger {
+          display: flex;
+        }
+
+        .hero {
+          grid-template-columns: 1fr;
+          padding: 90px 20px 52px;
+          gap: 0;
+          min-height: auto;
+        }
+        .hero-right {
+          display: flex;
+          justify-content: center;
+          margin-bottom: 24px;
+        }
+        .photo-wrap {
+          width: 160px;
+        }
+        .photo-yr {
+          width: 52px;
+          height: 52px;
+          top: -10px;
+          right: -10px;
+        }
+        .photo-yr .n {
+          font-size: 18px;
+        }
+        .photo-yr .l {
+          font-size: 6px;
+        }
+        .hero {
+          display: flex;
+          flex-direction: column-reverse;
+          padding: 90px 20px 52px;
+        }
+        h1 {
+          font-size: clamp(48px, 10vw, 72px);
+        }
+        .hero-p {
+          font-size: 14px;
+          max-width: 100%;
+        }
+        .hero-btns {
+          flex-direction: column;
+          gap: 12px;
+        }
+        .btn-main,
+        .btn-sec {
+          text-align: center;
+          padding: 14px 24px;
+        }
+
+        .stats-bar {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .st {
+          padding: 22px 16px;
+        }
+        .st-n {
+          font-size: 36px;
+        }
+
+        section {
+          padding: 56px 20px;
+        }
+        h2.s-ttl {
+          font-size: clamp(28px, 7vw, 40px);
+          margin-bottom: 36px;
+        }
+
+        .skills-grid {
+          grid-template-columns: 1fr;
+          gap: 2px;
+        }
+
+        .exp-wrap {
+          grid-template-columns: 1fr;
+          gap: 0;
+        }
+        .exp-tabs {
+          position: static !important;
+          top: auto !important;
+          display: flex;
+          flex-direction: row;
+          overflow-x: auto;
+          gap: 0;
+          padding-bottom: 0;
+          scrollbar-width: none;
+          border-bottom: 1px solid var(--border2);
+          margin-bottom: 28px;
+        }
+        .exp-tabs::-webkit-scrollbar {
+          display: none;
+        }
+        .exp-tab {
+          min-width: 150px;
+          flex-shrink: 0;
+          border-left: none !important;
+          border-bottom: 2px solid transparent;
+          border-radius: 0;
+          padding: 12px 16px;
+        }
+        .exp-tab.active,
+        .exp-tab:hover {
+          background: rgba(0, 212, 255, 0.07);
+          border-left: none !important;
+          border-left-color: transparent !important;
+          border-bottom-color: var(--cyan);
+        }
+        .et-yr {
+          display: none;
+        }
+
+        .proj-grid {
+          grid-template-columns: 1fr;
+          gap: 16px;
+        }
+
+        .cert-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .contact-wrap {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+        .cf-grid {
+          grid-template-columns: 1fr;
+        }
+        .fg.full {
+          grid-column: 1;
+        }
+
+        footer {
+          flex-direction: column;
+          gap: 14px;
+          text-align: center;
+          padding: 24px 20px;
+        }
+        .ft-links {
+          justify-content: center;
+          flex-wrap: wrap;
+          gap: 16px;
+        }
+        .ft-copy {
+          font-size: 11px;
+        }
+      }
+
+      /* ── MOBILE PORTRAIT (max 480px) ── */
+      @media (max-width: 480px) {
+        nav {
+          padding: 0 16px;
+          height: 60px;
+        }
+        .nav-logo-text {
+          font-size: 14px;
+        }
+        .nav-logo-sub {
+          display: none;
+        }
+        .nav-logo svg {
+          width: 36px;
+          height: 36px;
+        }
+
+        .hero {
+          padding: 80px 16px 44px;
+        }
+        h1 {
+          font-size: clamp(42px, 12vw, 62px);
+          letter-spacing: -1.5px;
+        }
+        .hero-hey {
+          font-size: 11px;
+        }
+        .hero-badge {
+          font-size: 10px;
+          padding: 5px 12px;
+        }
+        .hero-sub {
+          font-size: 13px;
+        }
+        .hero-p {
+          font-size: 13px;
+        }
+
+        .stats-bar {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .st {
+          padding: 18px 10px;
+        }
+        .st-n {
+          font-size: 30px;
+        }
+        .st-l {
+          font-size: 9px;
+          letter-spacing: 1.5px;
+        }
+
+        section {
+          padding: 48px 16px;
+        }
+        .s-eye {
+          font-size: 9px;
+        }
+        h2.s-ttl {
+          font-size: clamp(24px, 8vw, 34px);
+          margin-bottom: 28px;
+        }
+
+        .sk {
+          padding: 22px 20px;
+        }
+        .sk-name {
+          font-size: 14px;
+        }
+        .sk-desc {
+          font-size: 12px;
+        }
+
+        .ep-role {
+          font-size: 20px;
+        }
+        .ep-bullets li {
+          font-size: 13px;
+        }
+
+        .proj-head {
+          flex-direction: column;
+          gap: 10px;
+          align-items: flex-start;
+        }
+        .proj-name {
+          font-size: 17px;
+        }
+        .proj-body {
+          padding: 18px 20px;
+        }
+        .proj-footer {
+          padding: 12px 20px;
+        }
+
+        .modal {
+          border-radius: 0;
+        }
+        .modal-overlay {
+          padding: 0;
+          align-items: flex-end;
+        }
+        .modal-top {
+          padding: 28px 24px 20px;
+        }
+        .modal-title {
+          font-size: 24px;
+        }
+        .modal-body {
+          padding: 24px;
+        }
+        .modal-bullets li {
+          font-size: 12.5px;
+        }
+
+        .cert-grid {
+          grid-template-columns: 1fr;
+        }
+        .cert-card {
+          padding: 18px;
+        }
+
+        .c-card {
+          padding: 14px 16px;
+        }
+        .c-ico {
+          width: 40px;
+          height: 40px;
+          font-size: 17px;
+        }
+        .c-val {
+          font-size: 13px;
+        }
+
+        .cf-submit {
+          font-size: 12px;
+        }
+
+        footer {
+          padding: 20px 16px;
+        }
+        .ft-name {
+          font-size: 13px;
+        }
+        .ft-links {
+          gap: 12px;
+        }
+
+        /* modals sheet from bottom on mobile */
+        .modal-overlay {
+          align-items: flex-end;
+        }
+        .modal {
+          max-height: 88vh;
+          border-bottom-left-radius: 0;
+          border-bottom-right-radius: 0;
+        }
+      }
+    </style>
+    <meta
+      property="og:image"
+      content="https://jay14795.github.io/J-new-portfolio/assets/images/jay-gandhi.jpg"
+    />
+    <meta property="og:image:width" content="799" />
+    <meta property="og:image:height" content="1200" />
+    <meta property="og:image:alt" content="Jay Gandhi profile photograph" />
+    <meta
+      name="twitter:image"
+      content="https://jay14795.github.io/J-new-portfolio/assets/images/jay-gandhi.jpg"
+    />
+    <meta name="twitter:image:alt" content="Jay Gandhi profile photograph" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "name": "Jay Gandhi",
+            "givenName": "Jay",
+            "familyName": "Gandhi",
+            "jobTitle": "Senior QA Lead & Test Automation Architect",
+            "description": "Quality assurance and test automation professional specializing in Cypress, Playwright, Selenium and AI-assisted testing.",
+            "url": "https://jay14795.github.io/J-new-portfolio/",
+            "knowsAbout": [
+              "Test Automation",
+              "Cypress",
+              "Playwright",
+              "Selenium",
+              "Appium",
+              "Quality Assurance",
+              "Software Testing",
+              "API Testing",
+              "Postman",
+              "Swagger",
+              "AI-Augmented Testing",
+              "Cursor AI",
+              "GitHub Copilot",
+              "Claude Code",
+              "Vibe Testing",
+              "Agile",
+              "Scrum",
+              "SDLC",
+              "STLC",
+              "Jira",
+              "Fintech Testing",
+              "Mobile Testing",
+              "ERP Testing",
+              "CI/CD"
+            ],
+            "hasCredential": [
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "NSDC Advanced Selenium Certificate"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "Selectors Hub Certification"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "Test Case Studio Certification"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "Project Management Assessment"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "B.E. Electronics & Communication, Hasmukh Goswami College of Engineering"
+              }
+            ],
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "Hasmukh Goswami College of Engineering",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Vahelal",
+                "addressCountry": "IN"
+              }
+            },
+            "worksFor": {
+              "@type": "Organization",
+              "name": "OpenXcell AI Development Company",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Ahmedabad",
+                "addressCountry": "IN"
+              }
+            },
+            "@id": "https://jay14795.github.io/J-new-portfolio/#person",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://jay14795.github.io/J-new-portfolio/assets/images/jay-gandhi.jpg",
+              "width": 799,
+              "height": 1200
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://jay14795.github.io/J-new-portfolio/#website",
+            "url": "https://jay14795.github.io/J-new-portfolio/",
+            "name": "Jay Gandhi | QA and Test Automation",
+            "publisher": {
+              "@id": "https://jay14795.github.io/J-new-portfolio/#person"
+            },
+            "inLanguage": "en"
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://jay14795.github.io/J-new-portfolio/#profile",
+            "url": "https://jay14795.github.io/J-new-portfolio/",
+            "name": "Jay Gandhi | Senior QA Lead and Test Automation Architect",
+            "isPartOf": {
+              "@id": "https://jay14795.github.io/J-new-portfolio/#website"
+            },
+            "mainEntity": {
+              "@id": "https://jay14795.github.io/J-new-portfolio/#person"
+            },
+            "inLanguage": "en"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="cur"></div>
+    <div id="cur-r"></div>
+
+    <!-- NAV -->
+    <nav>
+      <a class="nav-logo" href="#home">
+        <!-- Professional SVG Logo -->
+        <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient
+              id="lg1"
+              x1="0"
+              y1="0"
+              x2="44"
+              y2="44"
+              gradientUnits="userSpaceOnUse"
+            >
+              <stop offset="0%" stop-color="#00d4ff" />
+              <stop offset="100%" stop-color="#0dff8c" />
+            </linearGradient>
+            <linearGradient
+              id="lg2"
+              x1="44"
+              y1="0"
+              x2="0"
+              y2="44"
+              gradientUnits="userSpaceOnUse"
+            >
+              <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.3" />
+              <stop offset="100%" stop-color="#0dff8c" stop-opacity="0.3" />
+            </linearGradient>
+          </defs>
+          <!-- Outer hexagon frame -->
+          <polygon
+            points="22,2 40,12 40,32 22,42 4,32 4,12"
+            stroke="url(#lg1)"
+            stroke-width="1.5"
+            fill="rgba(0,212,255,0.05)"
+          />
+          <!-- Inner accent line -->
+          <polygon
+            points="22,7 36,15 36,29 22,37 8,29 8,15"
+            stroke="url(#lg2)"
+            stroke-width="0.8"
+            fill="none"
+          />
+          <!-- J letterform -->
+          <path
+            d="M19 14 L25 14 L25 26 C25 29.3 23 31 20.5 31 C18.2 31 16.5 29.8 16 28"
+            stroke="url(#lg1)"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            fill="none"
+          />
+          <!-- G letterform -->
+          <path
+            d="M28 19 C26.5 17.2 24.5 16.5 22.5 16.5 C19.2 16.5 17 19 17 22 C17 25 19.2 27.5 22.5 27.5 C24.8 27.5 26.8 26.2 27.5 24.5 L27.5 22.5 L24 22.5"
+            stroke="url(#lg1)"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            fill="none"
+          />
+        </svg>
+        <div>
+          <div class="nav-logo-text">Jay Gandhi</div>
+          <span class="nav-logo-sub">QA Lead · Automation Architect</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certs</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about" onclick="closeMobile()">About</a>
+      <a href="#skills" onclick="closeMobile()">Skills</a>
+      <a href="#experience" onclick="closeMobile()">Experience</a>
+      <a href="#projects" onclick="closeMobile()">Projects</a>
+      <a href="#certifications" onclick="closeMobile()">Certifications</a>
+      <a href="#contact" onclick="closeMobile()">Contact</a>
+      <a href="mailto:jaygandhi147@gmail.com" class="m-cta">Hire Me</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="grid-overlay"></div>
+      <div class="noise"></div>
+      <div class="hero-left">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>Available for Senior QA Roles
+        </div>
+        <p class="hero-hey"><span>//</span> hello, I'm</p>
+        <h1>
+          <span class="line1">Jay</span>
+          <span class="line2">Gandhi</span>
+        </h1>
+        <p class="hero-sub">
+          Senior QA Lead &nbsp;/&nbsp; Test Automation Architect &nbsp;/&nbsp;
+          AI-Augmented Quality Engineering
+        </p>
+        <p class="hero-p">
+          I build <strong>scalable automation frameworks</strong> with Cypress &
+          Playwright using Vibe Testing methodology. I leverage
+          <strong>Cursor, GitHub Copilot & Claude Code</strong> to support test
+          development velocity. <strong>8+ years</strong> — zero critical
+          production escapes.
+        </p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn-main">View My Work</a>
+          <a href="#contact" class="btn-sec">Let's Talk</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="photo-wrap">
+          <div class="photo-halo"></div>
+          <div class="photo-frame">
+            <img
+              src="assets/images/jay-gandhi.jpg"
+              alt="Jay Gandhi, quality assurance and test automation professional"
+              width="799"
+              height="1200"
+              fetchpriority="high"
+              style="height: auto"
+            />
+          </div>
+          <div class="photo-yr">
+            <div class="n">8+</div>
+            <div class="l">Years</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="stats-bar">
+      <div class="st rv">
+        <div class="st-n">15+</div>
+        <div class="st-l">Projects Delivered</div>
+      </div>
+      <div class="st rv d1">
+        <div class="st-n">300+</div>
+        <div class="st-l">AI-Generated Scripts</div>
+      </div>
+      <div class="st rv d2">
+        <div class="st-n">85%</div>
+        <div class="st-l">Avg Test Coverage</div>
+      </div>
+      <div class="st rv d3">
+        <div class="st-n">0</div>
+        <div class="st-l">Critical Prod Escapes</div>
+      </div>
+    </div>
+
+    <section id="about" style="background: var(--bg2); scroll-margin-top: 80px">
+      <div class="s-eye">Professional biography</div>
+      <h2 class="s-ttl">Who is <em>Jay Gandhi?</em></h2>
+      <div
+        class="ep-bullets"
+        style="max-width: 850px; color: var(--white); line-height: 1.9"
+      >
+        <p>
+          Jay Gandhi is a quality assurance and test automation professional
+          specializing in scalable automation frameworks, software testing and
+          AI-assisted quality engineering. His portfolio describes experience
+          across FinTech, SaaS, Healthcare, EdTech and ERP.
+        </p>
+        <p>
+          His technical focus includes Cypress, Playwright, Selenium, Appium,
+          API testing and CI/CD integration. He explores AI-assisted test
+          development using Cursor, GitHub Copilot and Claude Code.
+        </p>
+        <p>
+          <a href="#experience" style="color: var(--cyan)"
+            >Explore professional experience</a
+          >
+          ·
+          <a href="#projects" style="color: var(--cyan)">View project work</a> ·
+          <a href="#certifications" style="color: var(--cyan)"
+            >View certifications</a
+          >
+        </p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <p class="s-eye rv">Core Competencies</p>
+      <h2 class="s-ttl rv">My Technical <em>Arsenal</em></h2>
+      <div class="skills-grid">
+        <div class="sk rv">
+          <div class="sk-cat">AI Coding Assistants</div>
+          <div class="sk-name">AI-Powered Dev</div>
+          <div class="sk-desc">
+            Using Cursor, GitHub Copilot & Claude Code for intelligent test
+            script generation, framework scaffolding & code review — cutting
+            build time by 40%.
+          </div>
+          <div class="sk-chips">
+            <span class="chip">Cursor</span
+            ><span class="chip">GitHub Copilot</span
+            ><span class="chip">Claude Code</span>
+          </div>
+        </div>
+        <div class="sk rv d1">
+          <div class="sk-cat">Automation Frameworks</div>
+          <div class="sk-name">Framework Engineering</div>
+          <div class="sk-desc">
+            Architect Cypress & Playwright E2E frameworks from scratch using
+            Vibe Testing methodology with POM patterns. Also Selenium & Appium.
+          </div>
+          <div class="sk-chips">
+            <span class="chip">Cypress</span><span class="chip">Playwright</span
+            ><span class="chip">Selenium</span><span class="chip">Appium</span>
+          </div>
+        </div>
+        <div class="sk rv d2">
+          <div class="sk-cat">Methodology</div>
+          <div class="sk-name">Vibe Testing</div>
+          <div class="sk-desc">
+            Applying Vibe Testing principles to align automation with real user
+            behavior flows — tests that reflect genuine product usage patterns.
+          </div>
+          <div class="sk-chips">
+            <span class="chip">Vibe Testing</span><span class="chip">POM</span
+            ><span class="chip">BDD</span>
+          </div>
+        </div>
+        <div class="sk rv">
+          <div class="sk-cat">AI QA Tools</div>
+          <div class="sk-name">AI-Driven Testing</div>
+          <div class="sk-desc">
+            ChatGPT-4, TestCraft, Testsigma, Qase.io, AI Test Case Generator,
+            Test.io, Mocarro — 3x faster test authoring, integrated into
+            sprints.
+          </div>
+          <div class="sk-chips">
+            <span class="chip">ChatGPT-4</span
+            ><span class="chip">Testsigma</span><span class="chip">Qase.io</span
+            ><span class="chip">Test.io</span>
+          </div>
+        </div>
+        <div class="sk rv d1">
+          <div class="sk-cat">API Testing</div>
+          <div class="sk-name">Integration Validation</div>
+          <div class="sk-desc">
+            Deep API testing via Postman & Swagger. CRM integrations —
+            Salesforce, HubSpot & Five9. Built reusable libraries for rapid
+            onboarding.
+          </div>
+          <div class="sk-chips">
+            <span class="chip">Postman</span><span class="chip">Swagger</span
+            ><span class="chip">Salesforce</span
+            ><span class="chip">HubSpot</span>
+          </div>
+        </div>
+        <div class="sk rv d2">
+          <div class="sk-cat">Test Management</div>
+          <div class="sk-name">Defect & Process Control</div>
+          <div class="sk-desc">
+            End-to-end defect lifecycle via Jira, Bugzilla, Redmine & TestLink.
+            Full SDLC/STLC ownership in Agile/Scrum environments.
+          </div>
+          <div class="sk-chips">
+            <span class="chip">Jira</span><span class="chip">TestLink</span
+            ><span class="chip">Agile</span><span class="chip">Scrum</span>
+          </div>
+        </div>
+        <div class="sk rv">
+          <div class="sk-cat">Testing Types</div>
+          <div class="sk-name">Full-Spectrum Coverage</div>
+          <div class="sk-desc">
+            Manual, Automated, Regression, Performance, API, Mobile (iOS &
+            Android), E2E, UAT, Exploratory — every layer covered.
+          </div>
+          <div class="sk-chips">
+            <span class="chip">E2E</span><span class="chip">Mobile</span
+            ><span class="chip">UAT</span><span class="chip">Regression</span>
+          </div>
+        </div>
+        <div class="sk rv d1">
+          <div class="sk-cat">Leadership</div>
+          <div class="sk-name">QA Team Management</div>
+          <div class="sk-desc">
+            Building, mentoring & scaling QA teams. Establishing automation
+            benchmarks, KPI dashboards & release readiness quality gates.
+          </div>
+          <div class="sk-chips">
+            <span class="chip">Team Lead</span
+            ><span class="chip">Mentoring</span
+            ><span class="chip">Strategy</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <p class="s-eye rv">Career Timeline</p>
+      <h2 class="s-ttl rv">Where I've <em>Made Impact</em></h2>
+      <div class="exp-wrap">
+        <div class="exp-tabs rv">
+          <div class="exp-tab active" data-p="ep1">
+            <div class="et-role">Senior QA Lead</div>
+            <div class="et-co">OpenXcell AI Development</div>
+            <div class="et-yr">Mar 2025 – Present</div>
+          </div>
+          <div class="exp-tab" data-p="ep2">
+            <div class="et-role">Senior QA Analyst</div>
+            <div class="et-co">Impero IT Services</div>
+            <div class="et-yr">Jul 2023 – Feb 2025</div>
+          </div>
+          <div class="exp-tab" data-p="ep3">
+            <div class="et-role">QA → Sr. QA Analyst</div>
+            <div class="et-co">Silicon IT Hub Pvt. Ltd.</div>
+            <div class="et-yr">May 2018 – Jun 2023</div>
+          </div>
+          <div class="exp-tab" data-p="ep4">
+            <div class="et-role">Apprentice Technician</div>
+            <div class="et-co">Midco Limited</div>
+            <div class="et-yr">Nov 2016 – Nov 2017</div>
+          </div>
+        </div>
+        <div class="rv d2">
+          <div class="exp-panel active" id="ep1">
+            <div class="ep-role">Senior QA Lead</div>
+            <div class="ep-co">OpenXcell AI Development Company</div>
+            <div class="ep-meta">
+              Mar 2025 – Present &nbsp;·&nbsp; Ahmedabad, Gujarat
+            </div>
+            <ul class="ep-bullets">
+              <li>
+                Architected Cypress & Playwright automation frameworks from
+                scratch using Vibe Testing methodology — regression time cut
+                from 3 days to under 4 hours
+              </li>
+              <li>
+                Leveraged Cursor, GitHub Copilot & Claude Code to auto-generate
+                300+ test scripts, accelerating framework delivery by 40%
+              </li>
+              <li>
+                Integrated AI QA tools (ChatGPT-4, Testsigma, Qase.io, Test.io,
+                Mocarro) into sprint workflows, achieving 3x faster test case
+                authoring
+              </li>
+              <li>
+                Maintained zero critical-defect escapes across ERP, e-commerce,
+                insurance, banking & mobile applications
+              </li>
+              <li>
+                Mentored QA engineers on AI-assisted testing, automation best
+                practices & framework design patterns
+              </li>
+              <li>
+                Collaborated from sprint planning through release, embedding
+                quality gates at every stage of delivery
+              </li>
+            </ul>
+          </div>
+          <div class="exp-panel" id="ep2">
+            <div class="ep-role">Senior Quality Analyst</div>
+            <div class="ep-co">Impero IT Services Pvt. Ltd.</div>
+            <div class="ep-meta">
+              Jul 2023 – Feb 2025 &nbsp;·&nbsp; Ahmedabad, Gujarat
+            </div>
+            <ul class="ep-bullets">
+              <li>
+                Managed & mentored a team of QA Analysts, establishing standards
+                for test case design, automation coverage & defect reporting
+              </li>
+              <li>
+                Designed Playwright-based regression suites, reducing manual
+                effort by 50%+
+              </li>
+              <li>
+                Partnered with Engineering, Product & Operations to set quality
+                goals, acceptance criteria & release readiness benchmarks
+              </li>
+              <li>
+                Standardized QA documentation, KPI dashboards & sprint
+                reporting, increasing stakeholder visibility & team velocity
+              </li>
+              <li>
+                Conducted functional, regression, API & exploratory testing
+                across multiple product lines within Agile cycles
+              </li>
+            </ul>
+          </div>
+          <div class="exp-panel" id="ep3">
+            <div class="ep-role">Quality Analyst → Senior QA Analyst</div>
+            <div class="ep-co">Silicon IT Hub Pvt. Ltd.</div>
+            <div class="ep-meta">
+              May 2018 – Jun 2023 &nbsp;·&nbsp; Ahmedabad, Gujarat
+            </div>
+            <ul class="ep-bullets">
+              <li>
+                Progressed from QA Analyst to Senior QA owning test planning,
+                automation scripting & defect management across 5+ concurrent
+                projects
+              </li>
+              <li>
+                Built Selenium automation frameworks for fintech & insurance
+                platforms integrated with CI pipelines
+              </li>
+              <li>
+                Conducted thorough API testing via Postman & Swagger, validating
+                data integrity & third-party integrations
+              </li>
+              <li>
+                Delivered consistent quality across multiple Agile teams,
+                meeting all release deadlines without quality compromise
+              </li>
+            </ul>
+          </div>
+          <div class="exp-panel" id="ep4">
+            <div class="ep-role">Apprentice Technician</div>
+            <div class="ep-co">Midco Limited</div>
+            <div class="ep-meta">
+              Nov 2016 – Nov 2017 &nbsp;·&nbsp; Ahmedabad, Gujarat
+            </div>
+            <ul class="ep-bullets">
+              <li>
+                Completed a structured apprenticeship, building foundational
+                knowledge of industry standards & quality processes
+              </li>
+              <li>
+                Developed cross-team collaboration skills and hands-on
+                understanding of production-grade engineering standards
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <p class="s-eye rv">Project Portfolio</p>
+      <h2 class="s-ttl rv">High-Stakes Work <em>Across Industries</em></h2>
+      <div class="proj-grid">
+        <div class="proj-card rv" onclick="openModal('m1')">
+          <div class="proj-head">
+            <div class="proj-name">Meera AI</div>
+            <div class="proj-badge">QA Lead</div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-period">Mar 2025 – Present</div>
+            <p class="proj-short">
+              AI-powered conversational bot platform for text & voice.
+              Configured by industry, skills & use cases with auto-calling and
+              multilingual messaging.
+            </p>
+            <div class="proj-tags">
+              <span class="ptag">Cypress</span
+              ><span class="ptag">Claude Code</span
+              ><span class="ptag">Vibe Testing</span
+              ><span class="ptag">AI Bots</span>
+            </div>
+          </div>
+          <div class="proj-footer">
+            <span class="proj-click">View Details</span
+            ><span class="proj-arrow">→</span>
+          </div>
+        </div>
+
+        <div class="proj-card rv d1" onclick="openModal('m2')">
+          <div class="proj-head">
+            <div class="proj-name">REX Construction</div>
+            <div class="proj-badge">Sr. QA</div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-period">Mar 2025 – Present</div>
+            <p class="proj-short">
+              Full-scale construction platform — CMS, web & mobile. Built
+              Cypress framework cutting regression from 3 days to 4 hours.
+            </p>
+            <div class="proj-tags">
+              <span class="ptag">Cypress</span
+              ><span class="ptag">Cursor AI</span
+              ><span class="ptag">Mobile</span><span class="ptag">CMS</span>
+            </div>
+          </div>
+          <div class="proj-footer">
+            <span class="proj-click">View Details</span
+            ><span class="proj-arrow">→</span>
+          </div>
+        </div>
+
+        <div class="proj-card rv d2" onclick="openModal('m3')">
+          <div class="proj-head">
+            <div class="proj-name">U-LEARN</div>
+            <div class="proj-badge">Sr. QA</div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-period">Aug 2023 – Feb 2025</div>
+            <p class="proj-short">
+              Digital education platform for schools, teachers & parents.
+              Playwright POM achieving 85%+ automated test coverage.
+            </p>
+            <div class="proj-tags">
+              <span class="ptag">Playwright</span><span class="ptag">POM</span
+              ><span class="ptag">API Testing</span
+              ><span class="ptag">EdTech</span>
+            </div>
+          </div>
+          <div class="proj-footer">
+            <span class="proj-click">View Details</span
+            ><span class="proj-arrow">→</span>
+          </div>
+        </div>
+
+        <div class="proj-card rv" onclick="openModal('m4')">
+          <div class="proj-head">
+            <div class="proj-name">U-MART</div>
+            <div class="proj-badge">Sr. QA</div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-period">Aug 2023 – Feb 2025</div>
+            <p class="proj-short">
+              Multi-role marketplace — customers, delivery agents & admins. E2E
+              testing across mobile & web with full API validation.
+            </p>
+            <div class="proj-tags">
+              <span class="ptag">Selenium</span
+              ><span class="ptag">Mobile E2E</span
+              ><span class="ptag">Postman</span>
+            </div>
+          </div>
+          <div class="proj-footer">
+            <span class="proj-click">View Details</span
+            ><span class="proj-arrow">→</span>
+          </div>
+        </div>
+
+        <div class="proj-card rv d1" onclick="openModal('m5')">
+          <div class="proj-head">
+            <div class="proj-name">Pension Vault</div>
+            <div class="proj-badge">Sr. QA</div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-period">Jan 2023 – Present</div>
+            <p class="proj-short">
+              Multi-role pension management platform. Structured test plans &
+              API validation for secure financial operations & compliance.
+            </p>
+            <div class="proj-tags">
+              <span class="ptag">Fintech</span><span class="ptag">Swagger</span
+              ><span class="ptag">Security Testing</span>
+            </div>
+          </div>
+          <div class="proj-footer">
+            <span class="proj-click">View Details</span
+            ><span class="proj-arrow">→</span>
+          </div>
+        </div>
+
+        <div class="proj-card rv d2" onclick="openModal('m6')">
+          <div class="proj-head">
+            <div class="proj-name">CREDEBT</div>
+            <div class="proj-badge">Sr. QA Analyst</div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-period">Feb 2020 – May 2023</div>
+            <p class="proj-short">
+              Trade finance & credit fintech platform. Full-cycle QA — Selenium
+              automation, Swagger & Postman API testing, UAT across all modules.
+            </p>
+            <div class="proj-tags">
+              <span class="ptag">Selenium</span><span class="ptag">Swagger</span
+              ><span class="ptag">Trade Finance</span>
+            </div>
+          </div>
+          <div class="proj-footer">
+            <span class="proj-click">View Details</span
+            ><span class="proj-arrow">→</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT MODALS -->
+    <div class="modal-overlay" id="m1" onclick="closeOnBg(event, 'm1')">
+      <div class="modal">
+        <div class="modal-top">
+          <button class="modal-close" onclick="closeModal('m1')">✕</button>
+          <div class="modal-role-badge">QA Lead</div>
+          <div class="modal-title">Meera AI</div>
+          <div class="modal-period">
+            Mar 2025 – Present &nbsp;·&nbsp; OpenXcell AI Development
+          </div>
+        </div>
+        <div class="modal-body">
+          <div class="modal-section-label">Project Overview</div>
+          <p class="modal-desc">
+            Meera is an AI-powered conversational platform that creates
+            intelligent bots for text messaging and voice calls. Bots are fully
+            configurable based on Industry, Sub-Industry, Skills, and Use Cases
+            — serving verticals like Insurance, Higher Education, Financial
+            Services, Healthcare, and Home Services.
+          </p>
+          <p class="modal-desc">
+            The platform also features automated outbound calling with
+            intelligent follow-ups, callback scheduling, and warm call transfers
+            to human agents — all driven by user inputs and conversation
+            outcomes.
+          </p>
+          <div class="modal-section-label">My Contributions</div>
+          <ul class="modal-bullets">
+            <li>
+              Led full QA strategy for the platform — from test planning and
+              case authoring to framework build and release signoff
+            </li>
+            <li>
+              Designed and built a Cypress E2E automation framework using Vibe
+              Testing methodology to simulate real-world multi-turn conversation
+              flows
+            </li>
+            <li>
+              Leveraged Claude Code and GitHub Copilot to accelerate test script
+              generation for complex auto-calling and follow-up scenarios
+            </li>
+            <li>
+              Validated bot configuration workflows across industry verticals —
+              Insurance, Fintech, Healthcare, EdTech & Home Services
+            </li>
+            <li>
+              Conducted comprehensive API testing for bot orchestration, call
+              routing, and CRM integrations (Salesforce, HubSpot, Five9) via
+              Postman & Swagger
+            </li>
+            <li>
+              Verified multilingual messaging across 90+ languages and validated
+              TCPA-compliant workflows for regulatory adherence
+            </li>
+            <li>
+              Collaborated with AI and product teams to define edge cases for
+              conversational AI responses and flow integrity
+            </li>
+          </ul>
+          <div class="modal-section-label">Tech Stack</div>
+          <div class="modal-tags">
+            <span class="modal-tag">Cypress</span
+            ><span class="modal-tag">Vibe Testing</span
+            ><span class="modal-tag">Claude Code</span
+            ><span class="modal-tag">GitHub Copilot</span
+            ><span class="modal-tag">Postman</span
+            ><span class="modal-tag">Swagger</span
+            ><span class="modal-tag">Salesforce API</span
+            ><span class="modal-tag">HubSpot</span
+            ><span class="modal-tag">Five9</span
+            ><span class="modal-tag">Qase.io</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="m2" onclick="closeOnBg(event, 'm2')">
+      <div class="modal">
+        <div class="modal-top">
+          <button class="modal-close" onclick="closeModal('m2')">✕</button>
+          <div class="modal-role-badge">Sr. QA</div>
+          <div class="modal-title">REX Construction</div>
+          <div class="modal-period">
+            Mar 2025 – Present &nbsp;·&nbsp; OpenXcell AI Development
+          </div>
+        </div>
+        <div class="modal-body">
+          <div class="modal-section-label">Project Overview</div>
+          <p class="modal-desc">
+            REX is a full-scale digital platform purpose-built for the
+            construction industry, integrating a CMS, responsive web
+            application, and native mobile apps (iOS & Android). It supports
+            both enterprise clients and individual contractors with features
+            including AI-assisted support, document management, project
+            analytics, training modules, and subscription billing.
+          </p>
+          <div class="modal-section-label">My Contributions</div>
+          <ul class="modal-bullets">
+            <li>
+              Architected and built the entire Cypress automation framework from
+              scratch using Vibe Testing methodology — reducing regression cycle
+              time from 3 days to under 4 hours
+            </li>
+            <li>
+              Used Cursor AI editor for intelligent test script refactoring and
+              maintenance as platform features evolved rapidly
+            </li>
+            <li>
+              Led QA across CMS, web, iOS & Android applications — covering
+              AI-assisted support, document workflows, analytics dashboards &
+              subscriptions
+            </li>
+            <li>
+              Created comprehensive test plans covering functional, regression,
+              performance & API testing to ensure data integrity across user
+              roles
+            </li>
+            <li>
+              Collaborated closely with product & engineering teams to define
+              acceptance criteria from early sprint planning
+            </li>
+          </ul>
+          <div class="modal-section-label">Tech Stack</div>
+          <div class="modal-tags">
+            <span class="modal-tag">Cypress</span
+            ><span class="modal-tag">Cursor AI</span
+            ><span class="modal-tag">Vibe Testing</span
+            ><span class="modal-tag">Appium</span
+            ><span class="modal-tag">Postman</span
+            ><span class="modal-tag">Jira</span
+            ><span class="modal-tag">iOS Testing</span
+            ><span class="modal-tag">Android Testing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="m3" onclick="closeOnBg(event, 'm3')">
+      <div class="modal">
+        <div class="modal-top">
+          <button class="modal-close" onclick="closeModal('m3')">✕</button>
+          <div class="modal-role-badge">Sr. QA</div>
+          <div class="modal-title">U-LEARN</div>
+          <div class="modal-period">
+            Aug 2023 – Feb 2025 &nbsp;·&nbsp; Impero IT Services
+          </div>
+        </div>
+        <div class="modal-body">
+          <div class="modal-section-label">Project Overview</div>
+          <p class="modal-desc">
+            U-LEARN is a comprehensive digital education platform connecting
+            schools, teachers, students, and parents from early childhood
+            through graduation. The platform delivers learning content, progress
+            tracking, communication tools, and administrative workflows across
+            web and mobile applications.
+          </p>
+          <div class="modal-section-label">My Contributions</div>
+          <ul class="modal-bullets">
+            <li>
+              Developed a Playwright automation framework with Page Object Model
+              (POM) design, achieving 85%+ automated test coverage across web &
+              API layers
+            </li>
+            <li>
+              Authored test cases directly from user stories, ensuring complete
+              requirements traceability and acceptance criteria validation
+            </li>
+            <li>
+              Performed comprehensive API testing to verify data flows between
+              schools, teacher portals, student dashboards, and parent views
+            </li>
+            <li>
+              Conducted regression, functional & exploratory testing across web
+              and mobile (iOS & Android) with every sprint release
+            </li>
+            <li>
+              Managed defect lifecycle in Jira, providing detailed bug reports
+              and collaborating with dev teams for rapid resolution
+            </li>
+          </ul>
+          <div class="modal-section-label">Tech Stack</div>
+          <div class="modal-tags">
+            <span class="modal-tag">Playwright</span
+            ><span class="modal-tag">POM Design</span
+            ><span class="modal-tag">Postman</span
+            ><span class="modal-tag">Swagger</span
+            ><span class="modal-tag">Jira</span
+            ><span class="modal-tag">Appium</span
+            ><span class="modal-tag">Agile/Scrum</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="m4" onclick="closeOnBg(event, 'm4')">
+      <div class="modal">
+        <div class="modal-top">
+          <button class="modal-close" onclick="closeModal('m4')">✕</button>
+          <div class="modal-role-badge">Sr. QA</div>
+          <div class="modal-title">U-MART</div>
+          <div class="modal-period">
+            Aug 2023 – Feb 2025 &nbsp;·&nbsp; Impero IT Services
+          </div>
+        </div>
+        <div class="modal-body">
+          <div class="modal-section-label">Project Overview</div>
+          <p class="modal-desc">
+            U-MART is a multi-role marketplace platform serving three distinct
+            user personas: end customers, delivery agents, and platform
+            administrators. The system handles the full e-commerce lifecycle —
+            product browsing, ordering, real-time delivery tracking, and admin
+            management — across both mobile apps and web interfaces.
+          </p>
+          <div class="modal-section-label">My Contributions</div>
+          <ul class="modal-bullets">
+            <li>
+              Directed end-to-end QA across all three user roles — customer,
+              delivery agent & admin — on mobile (iOS/Android) and web
+            </li>
+            <li>
+              Built Selenium-based automation suite targeting critical purchase
+              and delivery flows, reducing manual regression effort
+              significantly
+            </li>
+            <li>
+              Conducted API validation using Postman for order management,
+              delivery tracking, and inventory synchronization endpoints
+            </li>
+            <li>
+              Authored detailed test cases ensuring cross-platform consistency
+              and performance reliability under load conditions
+            </li>
+            <li>
+              Managed all defects through Jira, maintaining a clear audit trail
+              and sprint-by-sprint quality metrics
+            </li>
+          </ul>
+          <div class="modal-section-label">Tech Stack</div>
+          <div class="modal-tags">
+            <span class="modal-tag">Selenium</span
+            ><span class="modal-tag">Appium</span
+            ><span class="modal-tag">Postman</span
+            ><span class="modal-tag">Jira</span
+            ><span class="modal-tag">Mobile Testing</span
+            ><span class="modal-tag">E2E Testing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="m5" onclick="closeOnBg(event, 'm5')">
+      <div class="modal">
+        <div class="modal-top">
+          <button class="modal-close" onclick="closeModal('m5')">✕</button>
+          <div class="modal-role-badge">Sr. QA</div>
+          <div class="modal-title">Pension Vault</div>
+          <div class="modal-period">
+            Jan 2023 – Present &nbsp;·&nbsp; Silicon IT Hub / OpenXcell
+          </div>
+        </div>
+        <div class="modal-body">
+          <div class="modal-section-label">Project Overview</div>
+          <p class="modal-desc">
+            Pension Vault is a secure financial platform for pension management
+            with four distinct user roles — employees, employers, pension
+            administrators, and auditors. The platform handles pension
+            contributions, fund tracking, reporting, and compliance across
+            regulatory frameworks.
+          </p>
+          <div class="modal-section-label">My Contributions</div>
+          <ul class="modal-bullets">
+            <li>
+              Managed QA for all four user roles, designing role-specific test
+              plans and ensuring data isolation between user types
+            </li>
+            <li>
+              Implemented structured test plans covering functional, security,
+              regression & UAT testing for all financial transaction flows
+            </li>
+            <li>
+              Validated APIs using Swagger and Postman for pension calculation
+              engines, contribution tracking & report generation
+            </li>
+            <li>
+              Ensured zero-defect financial computation accuracy — critical for
+              regulatory and audit compliance
+            </li>
+            <li>
+              Coordinated release readiness gates and final sign-off with
+              product & compliance stakeholders
+            </li>
+          </ul>
+          <div class="modal-section-label">Tech Stack</div>
+          <div class="modal-tags">
+            <span class="modal-tag">Postman</span
+            ><span class="modal-tag">Swagger</span
+            ><span class="modal-tag">TestLink</span
+            ><span class="modal-tag">Jira</span
+            ><span class="modal-tag">Security Testing</span
+            ><span class="modal-tag">UAT</span
+            ><span class="modal-tag">Regression</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="m6" onclick="closeOnBg(event, 'm6')">
+      <div class="modal">
+        <div class="modal-top">
+          <button class="modal-close" onclick="closeModal('m6')">✕</button>
+          <div class="modal-role-badge">Sr. QA Analyst</div>
+          <div class="modal-title">CREDEBT</div>
+          <div class="modal-period">
+            Feb 2020 – May 2023 &nbsp;·&nbsp; Silicon IT Hub Pvt. Ltd.
+          </div>
+        </div>
+        <div class="modal-body">
+          <div class="modal-section-label">Project Overview</div>
+          <p class="modal-desc">
+            CREDEBT is a fintech platform offering businesses access to trade
+            finance and credit alternatives — providing liquidity solutions
+            outside traditional banking. The platform manages the full credit
+            application, approval, funding, and repayment lifecycle.
+          </p>
+          <div class="modal-section-label">My Contributions</div>
+          <ul class="modal-bullets">
+            <li>
+              Delivered full-cycle QA from test planning through production
+              signoff — owning test case design, execution & defect management
+            </li>
+            <li>
+              Built Selenium automation framework targeting critical credit
+              application, approval & repayment user journeys
+            </li>
+            <li>
+              Conducted thorough API testing via Swagger and Postman, validating
+              financial calculation accuracy and third-party integrations
+            </li>
+            <li>
+              Performed regression, functional & UAT testing across all platform
+              modules with every major release
+            </li>
+            <li>
+              Maintained a stable, scalable product through multiple feature
+              releases supporting growing business volumes
+            </li>
+          </ul>
+          <div class="modal-section-label">Tech Stack</div>
+          <div class="modal-tags">
+            <span class="modal-tag">Selenium</span
+            ><span class="modal-tag">Postman</span
+            ><span class="modal-tag">Swagger</span
+            ><span class="modal-tag">Jira</span
+            ><span class="modal-tag">Bugzilla</span
+            ><span class="modal-tag">Regression Testing</span
+            ><span class="modal-tag">UAT</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications">
+      <p class="s-eye rv">Credentials</p>
+      <h2 class="s-ttl rv">Certifications <em>& Education</em></h2>
+      <div class="cert-grid">
+        <div class="cert-card rv">
+          <div class="cert-ico">🏆</div>
+          <div>
+            <div class="cert-title">NSDC Advanced Selenium Certificate</div>
+            <div class="cert-sub">National Skill Development Corporation</div>
+          </div>
+        </div>
+        <div class="cert-card rv d1">
+          <div class="cert-ico">🎯</div>
+          <div>
+            <div class="cert-title">Selectors Hub Certification Program</div>
+            <div class="cert-sub">Advanced Element Selection Strategies</div>
+          </div>
+        </div>
+        <div class="cert-card rv d2">
+          <div class="cert-ico">📋</div>
+          <div>
+            <div class="cert-title">Test Case Studio Certification</div>
+            <div class="cert-sub">Test Design & Management</div>
+          </div>
+        </div>
+        <div class="cert-card rv d3">
+          <div class="cert-ico">📊</div>
+          <div>
+            <div class="cert-title">Project Management Assessment</div>
+            <div class="cert-sub">PM Best Practices & Methodology</div>
+          </div>
+        </div>
+        <div class="cert-card rv">
+          <div class="cert-ico">🎓</div>
+          <div>
+            <div class="cert-title">B.E. Electronics & Communication</div>
+            <div class="cert-sub">
+              Hasmukh Goswami College of Engineering · 2016
+            </div>
+          </div>
+        </div>
+        <div class="cert-card rv d1">
+          <div class="cert-ico">📐</div>
+          <div>
+            <div class="cert-title">Diploma — Electronics & Communication</div>
+            <div class="cert-sub">F.D. Institute of Engineering · 2016</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" style="background: var(--bg2); scroll-margin-top: 80px">
+      <div class="s-eye">Professional profile</div>
+      <h2 class="s-ttl">Frequently asked <em>questions</em></h2>
+      <details
+        class="cert-card"
+        style="display: block; max-width: 850px; margin-bottom: 12px"
+      >
+        <summary style="cursor: pointer; font-weight: 700">
+          Who is Jay Gandhi?
+        </summary>
+        <p style="margin-top: 12px; line-height: 1.8; color: var(--white)">
+          Jay Gandhi is a quality assurance and test automation professional
+          focused on software testing, automation frameworks and AI-assisted
+          quality engineering.
+        </p>
+      </details>
+      <details
+        class="cert-card"
+        style="display: block; max-width: 850px; margin-bottom: 12px"
+      >
+        <summary style="cursor: pointer; font-weight: 700">
+          What tools does Jay Gandhi use?
+        </summary>
+        <p style="margin-top: 12px; line-height: 1.8; color: var(--white)">
+          His portfolio lists Cypress, Playwright, Selenium, Appium, Postman and
+          AI-assisted development tools.
+        </p>
+      </details>
+      <details
+        class="cert-card"
+        style="display: block; max-width: 850px; margin-bottom: 12px"
+      >
+        <summary style="cursor: pointer; font-weight: 700">
+          What industries has Jay Gandhi worked across?
+        </summary>
+        <p style="margin-top: 12px; line-height: 1.8; color: var(--white)">
+          His portfolio describes projects in FinTech, SaaS, Healthcare, EdTech
+          and ERP.
+        </p>
+      </details>
+      <details
+        class="cert-card"
+        style="display: block; max-width: 850px; margin-bottom: 12px"
+      >
+        <summary style="cursor: pointer; font-weight: 700">
+          What is his approach to AI-assisted testing?
+        </summary>
+        <p style="margin-top: 12px; line-height: 1.8; color: var(--white)">
+          He uses AI-assisted development tools to support test generation,
+          framework development and code review.
+        </p>
+      </details>
+    </section>
+    <!-- CONTACT -->
+    <section id="contact">
+      <p class="s-eye rv">Get In Touch</p>
+      <h2 class="s-ttl rv">Let's Build <em>Something Great</em></h2>
+      <div class="contact-wrap">
+        <div>
+          <div class="contact-cards">
+            <a class="c-card rv" href="mailto:jaygandhi147@gmail.com"
+              ><div class="c-ico">📧</div>
+              <div>
+                <div class="c-lbl">Email</div>
+                <div class="c-val">jaygandhi147@gmail.com</div>
+              </div></a
+            >
+            <address class="c-card rv d2" style="font-style: normal">
+              <div class="c-ico">📍</div>
+              <div>
+                <div class="c-lbl">Location</div>
+                <div class="c-val">Ahmedabad, Gujarat, India</div>
+              </div>
+            </address>
+          </div>
+        </div>
+        <div class="cf rv d1">
+          <p class="cf-intro">
+            Open to <strong>Senior QA Lead</strong>,
+            <strong>Automation Architect</strong>, and
+            <strong>QA Consulting</strong> roles. Fill out the form and I'll get
+            back within 24 hours.
+          </p>
+          <div id="cf-form">
+            <div class="cf-grid">
+              <div class="fg">
+                <label>First Name</label
+                ><input type="text" id="ff-fn" placeholder="John" />
+              </div>
+              <div class="fg">
+                <label>Last Name</label
+                ><input type="text" id="ff-ln" placeholder="Doe" />
+              </div>
+              <div class="fg full">
+                <label>Email Address</label
+                ><input
+                  type="email"
+                  id="ff-em"
+                  placeholder="john@company.com"
+                />
+              </div>
+              <div class="fg full">
+                <label>Subject</label>
+                <select id="ff-sub">
+                  <option value="">Select a topic...</option>
+                  <option>Full-time Senior QA Role</option>
+                  <option>Freelance / Contract QA</option>
+                  <option>Automation Consulting</option>
+                  <option>Framework Review</option>
+                  <option>General Enquiry</option>
+                </select>
+              </div>
+              <div class="fg full">
+                <label>Message</label
+                ><textarea
+                  rows="5"
+                  id="ff-msg"
+                  placeholder="Tell me about the opportunity or project..."
+                ></textarea>
+              </div>
+            </div>
+            <button class="cf-submit" onclick="sendMail()">
+              Send Message →
+            </button>
+            <p class="cf-note">
+              Your message will be sent directly to jaygandhi147@gmail.com
+            </p>
+          </div>
+          <div class="cf-success" id="cf-ok">
+            <div class="cf-success-icon">✅</div>
+            <div class="cf-success-title">Email Draft Opened</div>
+            <div class="cf-success-sub">
+              Review and send your message in your email application.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="ft-logo">
+        <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient
+              id="flg"
+              x1="0"
+              y1="0"
+              x2="36"
+              y2="36"
+              gradientUnits="userSpaceOnUse"
+            >
+              <stop offset="0%" stop-color="#00d4ff" />
+              <stop offset="100%" stop-color="#0dff8c" />
+            </linearGradient>
+          </defs>
+          <polygon
+            points="18,2 33,10.5 33,25.5 18,34 3,25.5 3,10.5"
+            stroke="url(#flg)"
+            stroke-width="1.5"
+            fill="rgba(0,212,255,0.05)"
+          />
+          <path
+            d="M15 11 L21 11 L21 21.5 C21 24 19.2 25.5 17 25.5 C15 25.5 13.5 24.5 13 23"
+            stroke="url(#flg)"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            fill="none"
+          />
+        </svg>
+        <div class="ft-name">Jay Gandhi</div>
+      </div>
+      <div class="ft-copy">
+        © 2025 Jay Gandhi · Senior QA Lead · Ahmedabad, India
+      </div>
+      <div class="ft-links">
+        <a href="#home">Top ↑</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="mailto:jaygandhi147@gmail.com">Email</a>
+      </div>
+    </footer>
+
+    <script>
+      // Custom cursor
+      const cur = document.getElementById("cur"),
+        curR = document.getElementById("cur-r");
+      let mx = 0,
+        my = 0,
+        rx = 0,
+        ry = 0;
+      document.addEventListener("mousemove", (e) => {
+        mx = e.clientX;
+        my = e.clientY;
+        cur.style.left = mx - 5 + "px";
+        cur.style.top = my - 5 + "px";
+      });
+      function animR() {
+        rx += (mx - rx) * 0.12;
+        ry += (my - ry) * 0.12;
+        curR.style.left = rx - 16 + "px";
+        curR.style.top = ry - 16 + "px";
+        requestAnimationFrame(animR);
+      }
+      animR();
+      document
+        .querySelectorAll("a,button,.proj-card,.exp-tab,.sk,.cert-card")
+        .forEach((el) => {
+          el.addEventListener("mouseenter", () => {
+            cur.style.transform = "scale(2.5)";
+            cur.style.background = "var(--green)";
+          });
+          el.addEventListener("mouseleave", () => {
+            cur.style.transform = "scale(1)";
+            cur.style.background = "var(--cyan)";
+          });
+        });
+
+      // Scroll reveal
+      if ("IntersectionObserver" in window) {
+        const obs = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((e) => {
+              if (e.isIntersecting) e.target.classList.add("in");
+            });
+          },
+          { threshold: 0.08 },
+        );
+        document.querySelectorAll(".rv").forEach((el) => obs.observe(el));
+      }
+
+      // Experience tabs
+      document.querySelectorAll(".exp-tab").forEach((tab) => {
+        tab.addEventListener("click", () => {
+          document
+            .querySelectorAll(".exp-tab")
+            .forEach((t) => t.classList.remove("active"));
+          document
+            .querySelectorAll(".exp-panel")
+            .forEach((p) => p.classList.remove("active"));
+          tab.classList.add("active");
+          document.getElementById(tab.dataset.p).classList.add("active");
+        });
+      });
+
+      // Project modals
+      function openModal(id) {
+        document.getElementById(id).classList.add("open");
+        document.body.style.overflow = "hidden";
+      }
+      function closeModal(id) {
+        document.getElementById(id).classList.remove("open");
+        document.body.style.overflow = "";
+      }
+      function closeOnBg(e, id) {
+        if (e.target === document.getElementById(id)) closeModal(id);
+      }
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape")
+          document
+            .querySelectorAll(".modal-overlay.open")
+            .forEach((m) => m.classList.remove("open"));
+      });
+
+      // Hamburger menu
+      const hbg = document.getElementById("hamburger");
+      const mMenu = document.getElementById("mobileMenu");
+      hbg.addEventListener("click", () => {
+        hbg.classList.toggle("open");
+        mMenu.classList.toggle("open");
+        document.body.style.overflow = mMenu.classList.contains("open")
+          ? "hidden"
+          : "";
+      });
+      function closeMobile() {
+        hbg.classList.remove("open");
+        mMenu.classList.remove("open");
+        document.body.style.overflow = "";
+      }
+      // Close mobile menu on resize to desktop
+      window.addEventListener("resize", () => {
+        if (window.innerWidth > 768) closeMobile();
+      });
+
+      // Active nav link highlight on scroll
+      const sections = document.querySelectorAll(
+        'section[id], div[id="about"]',
+      );
+      const navLinks = document.querySelectorAll(
+        ".nav-links a, .mobile-menu a",
+      );
+      const scrollSpy = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              navLinks.forEach((a) => {
+                a.style.color =
+                  a.getAttribute("href") === "#" + e.target.id
+                    ? "var(--cyan)"
+                    : "";
+              });
+            }
+          });
+        },
+        { threshold: 0.35 },
+      );
+      sections.forEach((s) => scrollSpy.observe(s));
+
+      // Smooth touch scrolling hint for exp tabs on mobile
+      const expTabs = document.querySelector(".exp-tabs");
+      if (expTabs) {
+        let isDown = false,
+          startX,
+          scrollLeft;
+        expTabs.addEventListener("mousedown", (e) => {
+          isDown = true;
+          startX = e.pageX - expTabs.offsetLeft;
+          scrollLeft = expTabs.scrollLeft;
+        });
+        expTabs.addEventListener("mouseleave", () => (isDown = false));
+        expTabs.addEventListener("mouseup", () => (isDown = false));
+        expTabs.addEventListener("mousemove", (e) => {
+          if (!isDown) return;
+          e.preventDefault();
+          const x = e.pageX - expTabs.offsetLeft;
+          expTabs.scrollLeft = scrollLeft - (x - startX) * 1.5;
+        });
+      }
+
+      // Contact form → mailto to jaygandhi147@gmail.com
+      function sendMail() {
+        const fn = document.getElementById("ff-fn").value.trim();
+        const ln = document.getElementById("ff-ln").value.trim();
+        const em = document.getElementById("ff-em").value.trim();
+        const sub = document.getElementById("ff-sub").value;
+        const msg = document.getElementById("ff-msg").value.trim();
+        if (!fn || !em || !msg) {
+          alert("Please fill in your name, email and message.");
+          return;
+        }
+        const subject = encodeURIComponent(
+          (sub || "Portfolio Enquiry") + " — from " + fn + " " + ln,
+        );
+        const body = encodeURIComponent(
+          "Hi Jay,\n\n" +
+            msg +
+            "\n\n---\nFrom: " +
+            fn +
+            " " +
+            ln +
+            "\nEmail: " +
+            em +
+            "\nSubject: " +
+            (sub || "General Enquiry"),
+        );
+        window.location.href =
+          "mailto:jaygandhi147@gmail.com?subject=" + subject + "&body=" + body;
+        document.getElementById("cf-form").style.display = "none";
+        document.getElementById("cf-ok").style.display = "block";
+      }
+    </script>
+  </body>
+</html>
