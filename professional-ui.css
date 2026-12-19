@@ -6,3 +6,4 @@ nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--border2);box-
 @media(max-width:850px){.hero{gap:28px;padding-top:115px}.hero h1{font-size:clamp(40px,6vw,60px)}}
 @media(max-width:600px){.hero{padding-top:92px;padding-bottom:40px;gap:24px}.hero h1{letter-spacing:-2px}.hero-sub{font-size:19px}.photo-wrap{max-width:190px}section:not(.hero){padding-top:44px;padding-bottom:44px}.stats-bar{border-radius:12px}.sk,.proj-card,.cert-card{border-radius:12px}}
 #contact .contact-lead{color:#c1cfe2}#contact .contact-option{background:#20334e;border:1px solid #3b5272;color:#fff;box-shadow:none}#contact .contact-option h3{color:#fff}#contact .contact-option p{color:#c1cfe2}#contact .contact-symbol{background:#304b70;color:#c5dcff;border-color:#48638a}#contact .contact-kicker{color:#a6e3d2}#contact .contact-option:hover{border-color:#a9c8ff;background:#263e5e}
+    
